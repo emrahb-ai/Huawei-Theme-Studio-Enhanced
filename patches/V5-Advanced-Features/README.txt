@@ -1,0 +1,5 @@
+THEME STUDIO ADVANCED FEATURES V5 (experimental profile extension)
+Target: Theme Studio 11.0.20.310 / HWHD09 Smart. Requires our verified Sleep Decimal V2 profile; V3 and V4 are compatible and untouched.
+Close Theme Studio before applying. Extract the ZIP. Drag the installation folder onto Advanced_Check.bat. Then drag onto Advanced_Enable.bat (all 20 donor codes, including 143 already enabled). Advanced_Enable_Conservative.bat omits the six inferred draw-type associations, but retains their data declarations. Restart and test a new project or reimport.
+Advanced_Restore.bat restores the exact V2 profile backed up before this patch, retaining V3/V4 app.asar. Do not delete backups.
+This only extends profile metadata, not the simulation engine, compiler, firmware or device permissions. Six draw associations are inferred (5,29,76-79); other links are copied from verified original profiles. Existing 29 complication providers and 20 draw types are retained; no new providers or AOD capabilities invented. Preview/export/device support must be tested. No direct watch transfer feature is enabled.

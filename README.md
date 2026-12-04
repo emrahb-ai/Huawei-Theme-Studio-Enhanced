@@ -53,5 +53,3 @@ The HWT import converter is maintained separately: [Huawei-hwt-Watchface-Extract
 ## License
 
 No project-wide license has been selected yet. Huawei trademarks and original application code remain subject to their respective rights. Review applicable terms before using or redistributing patches.
-
-> Initial repository setup: patch source upload is pending.

@@ -1,0 +1,393 @@
+{
+  "source": "resources.zip: original seven watch profiles",
+  "tested": "local copy of exact V2 profile and original donor profiles",
+  "checks": {
+    "apply": true,
+    "repeat_apply": true,
+    "conservative_switch": true,
+    "exact_restore": true,
+    "original_values_preserved": true,
+    "other_constraints_preserved": true
+  },
+  "counts": {
+    "original_smart": 133,
+    "v2": 135,
+    "v5": 154,
+    "new_vs_v2": 19,
+    "donor_codes": 20
+  },
+  "features": [
+    {
+      "code": 5,
+      "label": "PM2.5",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_AQI"
+      ],
+      "draw_types": [
+        "arcText",
+        "combinedRes",
+        "text"
+      ],
+      "experimental_draw_links": [
+        "text",
+        "combinedRes",
+        "arcText"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 29,
+      "label": "Date Combile",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DATE"
+      ],
+      "draw_types": [
+        "arcText",
+        "combinedRes",
+        "text"
+      ],
+      "experimental_draw_links": [
+        "text",
+        "combinedRes",
+        "arcText"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 76,
+      "label": "Dual Hour High 12",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DUAL_TIME"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [
+        "selectedRes"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 77,
+      "label": "Dual Hour Low 12",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DUAL_TIME"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [
+        "selectedRes"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 78,
+      "label": "Dual Hour High 24",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DUAL_TIME"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [
+        "selectedRes"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 79,
+      "label": "Dual Hour Low 24",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DUAL_TIME"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [
+        "selectedRes"
+      ],
+      "already_present": false
+    },
+    {
+      "code": 95,
+      "label": "The first 12 solar terms of the 24 solar terms",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_LUNAR_CALENDAR"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 96,
+      "label": "12 solar terms after 24 solar terms",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_LUNAR_CALENDAR"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 97,
+      "label": "Lunar calendar before Which of the first 12 solar terms",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_LUNAR_CALENDAR"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 98,
+      "label": "Lunar calendar before Which of the last 12 solar terms",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_LUNAR_CALENDAR"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 118,
+      "label": "Date Ratio",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_MONTH"
+      ],
+      "draw_types": [
+        "arcRes",
+        "handRes",
+        "lineRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 139,
+      "label": "Constellation enumeration",
+      "donors": [
+        "sport"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_DATE"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 142,
+      "label": "Sleep Text",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_SLEEP"
+      ],
+      "draw_types": [
+        "arcText",
+        "text",
+        "textTwowild"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 143,
+      "label": "Sleep Ratio",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_SLEEP"
+      ],
+      "draw_types": [
+        "arcRes",
+        "handRes",
+        "lineRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": true
+    },
+    {
+      "code": 239,
+      "label": "Steps Select Ratio",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_STEPS"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 240,
+      "label": "Standup Times Select Ratio",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_STANDUPTIMES"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 241,
+      "label": "Strength Time Select Ratio",
+      "donors": [
+        "fara",
+        "sport",
+        "stia",
+        "yoda"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_STRENTHTIME"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 250,
+      "label": "Month High",
+      "donors": [
+        "aslan",
+        "kitty"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_MONTH"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 251,
+      "label": "Month Low",
+      "donors": [
+        "aslan",
+        "kitty"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_MONTH"
+      ],
+      "draw_types": [
+        "selectedRes"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    },
+    {
+      "code": 254,
+      "label": "Week",
+      "donors": [
+        "aslan",
+        "kitty"
+      ],
+      "categories": [
+        "APP_DATA_TYPE_WEEK"
+      ],
+      "draw_types": [
+        "arcText",
+        "combinedRes",
+        "text",
+        "textTwowild"
+      ],
+      "experimental_draw_links": [],
+      "already_present": false
+    }
+  ],
+  "not_tested": [
+    "Theme Studio GUI",
+    "preview",
+    "export",
+    "watch",
+    "new simulator controls"
+  ],
+  "direct_transfer": {
+    "main_js": "syncHwt uses ADB get-state then push to /sdcard/Huawei/Themes/ for phone/tablet/foldable; no corresponding watch path found in scanned bundles"
+  }
+}

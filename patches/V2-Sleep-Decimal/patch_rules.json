@@ -1,0 +1,32 @@
+{
+  "asar_sha256": "3bf5c09c91dc3f063988aac4f8ad634d6ccaef48fdac596e6d0eefe1bfbf3e74",
+  "mapping_sha256": "084e579876e737de4a32182a9872fc4b0b9c391565695a73fd52e7a0e633fbd4",
+  "main.js": [
+    [
+      "singleSelectedRes(e,t,r){let a=\"\",i=\"1001\"===e.valueType||1001===e.valueType;for(let t in e)switch(t){",
+      "singleSelectedRes(e,t,r){let a=\"\",i=\"1001\"===e.valueType||1001===e.valueType;for(let t in e)switch(t){case\"floatData\":case\"unitIcon\":if(Number(e.valueType)===357)a+=`${toLine(t)} = \"${e[t]===true||e[t]===\"true\"||e[t]===1||e[t]===\"1\"}\" \\n`;break;"
+    ],
+    [
+      "watchConvertGt(e,t){let r=[];\"combinedRes\"===t&&\"string\"==typeof e.resDefault&&(r.push(e.resInvalid),r.push(e.resDefault),e.resDefault=r)}",
+      "watchConvertGt(e,t){let r=[];\"combinedRes\"===t&&\"string\"==typeof e.resDefault&&(r.push(e.resInvalid),r.push(e.resDefault),e.resDefault=r);if(t===\"combinedRes\"&&Number(e.valueType)===357){if(e.resNameDecimalPoint)e.resDecimalPoint=Array.isArray(e.resNameDecimalPoint)?e.resNameDecimalPoint[0]:e.resNameDecimalPoint;if(e.resNameUnitIcon)e.resUnitIcon=Array.isArray(e.resNameUnitIcon)?e.resNameUnitIcon:[e.resNameUnitIcon];for(const k of [\"floatData\",\"unitIcon\"])if(e[k]!=null)e[k]=e[k]===true||e[k]===\"true\"||e[k]===1||e[k]===\"1\";}}"
+    ]
+  ],
+  "renderer.js": [
+    [
+      "let N=[];if(this.itemLayer.invalidChecked)N.push(s[0]);else{let e=this.getVal(Number(t)||0,I);",
+      "let N=[];if(this.itemLayer.invalidChecked)N.push(s[0]);else if(Number(this.itemLayer.properties.valueType)===357&&this.itemLayer.properties.$path.resNameDecimalPoint&&this.itemLayer.properties.$path.resNameDecimalPoint[0]&&this.itemLayer.properties.$path.resNameUnitIcon&&this.itemLayer.properties.$path.resNameUnitIcon[0]){let p=this.itemLayer.properties.$path;for(let c of (Number(t)||0).toFixed(1)){let a=c===\".\"?p.resNameDecimalPoint[0]:i[c];if(a)N.push(a)}N.push(p.resNameUnitIcon[0])}else{let e=this.getVal(Number(t)||0,I);"
+    ],
+    [
+      ":\"selectedOrderedRes\"===this.itemLayer.type&&(i[M].title=this.$t(\"watch.editor.property.path.photo\")+M.substring(7));for(let s=0;s<t;s++)",
+      ":\"resNameDecimalPoint\"===M?(t=1,i[M].title=\"Decimal Point\"):\"resNameUnitIcon\"===M?(t=1,i[M].title=\"Hour Unit\"):\"selectedOrderedRes\"===this.itemLayer.type&&(i[M].title=this.$t(\"watch.editor.property.path.photo\")+M.substring(7));for(let s=0;s<t;s++)"
+    ],
+    [
+      "[\"resName\",\"resNameInvalid\",\"resNameDefault\",\"resNameSign\"]},deg:",
+      "(Number(this.itemLayer.properties.valueType)===357?[\"resName\",\"resNameInvalid\",\"resNameDefault\",\"resNameSign\",\"resNameDecimalPoint\",\"resNameUnitIcon\"]:[\"resName\",\"resNameInvalid\",\"resNameDefault\",\"resNameSign\"])},deg:"
+    ],
+    [
+      "label(e,t,i,M){if(\"resNameInvalid\"===M)",
+      "label(e,t,i,M){if(M===\"resNameDecimalPoint\")return \".\";if(M===\"resNameUnitIcon\")return \"h\";if(\"resNameInvalid\"===M)"
+    ]
+  ]
+}

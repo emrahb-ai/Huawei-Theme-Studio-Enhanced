@@ -1,0 +1,35 @@
+{
+  "v2_sha256": "7efd6455419e50cfaa50141216b54f99ed5c34ddc25538599c9d864187a08ffe",
+  "v2_profile_sha256": "446ae0dcdba2be19f547c3252101fa0879d7bd1f417c0a30f4a40c812e8f0366",
+  "v2_mapping_sha256": "f846c065dc64f2b4186404f80d016cbd99099f516ab674afc5a0ae59de752fda",
+  "module": "1313:function(e){e.exports=JSON.parse('",
+  "group": {
+    "id": "SLEEP",
+    "label_cn": "睡眠",
+    "label_en": "Sleep",
+    "types": [
+      {
+        "id": "SLEEP_DURATION_NUM",
+        "label_cn": "睡眠时长（小时）",
+        "label_en": "Sleep Duration (h)",
+        "type": "Num",
+        "valueTypes": [
+          357
+        ],
+        "defaultValue": 7.3
+      },
+      {
+        "id": "SLEEP_RATIO_PERCENT",
+        "label_cn": "睡眠比例",
+        "label_en": "Sleep Ratio",
+        "type": "Ratio",
+        "valueTypes": [
+          143
+        ],
+        "minNum": 0,
+        "maxNum": 100,
+        "defaultValue": 80
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "target": "HWHD09 / Smart",
+  "version": "11.0.20.310",
+  "v2_profile_sha256": "446ae0dcdba2be19f547c3252101fa0879d7bd1f417c0a30f4a40c812e8f0366",
+  "donor_sha256": {
+    "aslan": "bf8ab17043c7f20b354c598a49e2cd5cc70a5ace62a581a17ba63f831afc9d98",
+    "fara": "ecc6b5f9b61b4388cec2664ca5a0d0dfb879b0207276f19d0c4ed8c70da667e6",
+    "kitty": "371f88b39e09c1388c089b04dba6bd9092a63405d88943090ab509327fd6067d",
+    "sport": "d9df24228012029106d58703e9df8e9a4605c3b56766ae56510da3a8f1ed6db4",
+    "stia": "5335a0d350b6c0b2b629656406f0939fc47b790f8c9986a70f6b05bf1d64d4ba",
+    "yoda": "6c737b1a49036fa29ce8dabe7bf2c5231464e2ae037a4e875c78fde86ceb3e22"
+  },
+  "codes": [
+    5,
+    29,
+    76,
+    77,
+    78,
+    79,
+    95,
+    96,
+    97,
+    98,
+    118,
+    139,
+    142,
+    143,
+    239,
+    240,
+    241,
+    250,
+    251,
+    254
+  ],
+  "inferred_draw_links": {
+    "5": [
+      "text",
+      "combinedRes",
+      "arcText"
+    ],
+    "29": [
+      "text",
+      "combinedRes",
+      "arcText"
+    ],
+    "76": [
+      "selectedRes"
+    ],
+    "77": [
+      "selectedRes"
+    ],
+    "78": [
+      "selectedRes"
+    ],
+    "79": [
+      "selectedRes"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+*.state.json
+*.asar
+*.hwt
+*.bin
+*.exe
+resources.zip
+resources(1).zip

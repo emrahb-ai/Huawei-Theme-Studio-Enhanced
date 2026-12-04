@@ -1,0 +1,29 @@
+{
+  "source_profile_sha256": "2e19589acfd87603de6ff07a1e0d99244f3a227f38d2cf6044a11859daad5fcc",
+  "tests": [
+    {
+      "mode": "both",
+      "ok": true,
+      "sha256": "b05a6c2db0c0f9fd6f43c33f0f65bdaee4e83eadee5a8849072c28abdc081279"
+    },
+    {
+      "mode": "both",
+      "ok": true,
+      "sha256": "b05a6c2db0c0f9fd6f43c33f0f65bdaee4e83eadee5a8849072c28abdc081279"
+    },
+    {
+      "mode": "ratio",
+      "ok": true,
+      "sha256": "9914eb31e595b7f0d277cb465b8fb282008dff7b3a0bb672307222e9179d0a5d"
+    },
+    {
+      "mode": "restore",
+      "ok": true,
+      "sha256": "2e19589acfd87603de6ff07a1e0d99244f3a227f38d2cf6044a11859daad5fcc"
+    }
+  ],
+  "restore_byte_identical": true,
+  "unknown_modified_profile_rejected": true,
+  "gui_tested": false,
+  "duration_definition": "experimental Raw integer sample; decimal and unit not implemented"
+}

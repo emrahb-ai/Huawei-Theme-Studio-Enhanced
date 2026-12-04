@@ -1,0 +1,251 @@
+{
+  "target": "Theme Studio 11.0.20.310, exact Sleep Preview V3",
+  "v3_sha256": "cf1cc7e234c9e4da8d7f8918321a4910756f259b161d7e297830b711fb934f9c",
+  "v4_sha256": "c61f19b411c93dc31533a20702c2643dc9e468265fc6c1805e754101cba03796",
+  "node_syntax": "PASS",
+  "browser_fixture": {
+    "cases": 18,
+    "details": [
+      {
+        "playing": false,
+        "align": "center",
+        "width": 36,
+        "position": [
+          215,
+          115
+        ],
+        "translation": [
+          -18,
+          -19
+        ]
+      },
+      {
+        "playing": false,
+        "align": "center",
+        "width": 72,
+        "position": [
+          197,
+          115
+        ],
+        "translation": [
+          -36,
+          -19
+        ]
+      },
+      {
+        "playing": false,
+        "align": "center",
+        "width": 90,
+        "position": [
+          188,
+          115
+        ],
+        "translation": [
+          -45,
+          -19
+        ]
+      },
+      {
+        "playing": false,
+        "align": "right",
+        "width": 36,
+        "position": [
+          197,
+          134
+        ],
+        "translation": [
+          -36,
+          0
+        ]
+      },
+      {
+        "playing": false,
+        "align": "right",
+        "width": 72,
+        "position": [
+          161,
+          134
+        ],
+        "translation": [
+          -72,
+          0
+        ]
+      },
+      {
+        "playing": false,
+        "align": "right",
+        "width": 90,
+        "position": [
+          143,
+          134
+        ],
+        "translation": [
+          -90,
+          0
+        ]
+      },
+      {
+        "playing": false,
+        "align": "left",
+        "width": 36,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": false,
+        "align": "left",
+        "width": 72,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": false,
+        "align": "left",
+        "width": 90,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "center",
+        "width": 36,
+        "position": [
+          215,
+          115
+        ],
+        "translation": [
+          -18,
+          -19
+        ]
+      },
+      {
+        "playing": true,
+        "align": "center",
+        "width": 72,
+        "position": [
+          197,
+          115
+        ],
+        "translation": [
+          -36,
+          -19
+        ]
+      },
+      {
+        "playing": true,
+        "align": "center",
+        "width": 90,
+        "position": [
+          188,
+          115
+        ],
+        "translation": [
+          -45,
+          -19
+        ]
+      },
+      {
+        "playing": true,
+        "align": "right",
+        "width": 36,
+        "position": [
+          197,
+          134
+        ],
+        "translation": [
+          -36,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "right",
+        "width": 72,
+        "position": [
+          161,
+          134
+        ],
+        "translation": [
+          -72,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "right",
+        "width": 90,
+        "position": [
+          143,
+          134
+        ],
+        "translation": [
+          -90,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "left",
+        "width": 36,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "left",
+        "width": 72,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "align": "left",
+        "width": 90,
+        "position": [
+          233,
+          134
+        ],
+        "translation": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "asar_roundtrip": "PASS",
+  "apply_check_repeat_restore": "PASS",
+  "v2_main_and_v3_health_bundle_preserved": "PASS",
+  "hwt_files_modified": false,
+  "theme_studio_gui_tested": false,
+  "watch_tested": false
+}

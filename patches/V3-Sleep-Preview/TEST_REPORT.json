@@ -1,0 +1,40 @@
+{
+  "node_syntax_check": "PASS",
+  "asar_roundtrip": "PASS",
+  "v2_main_renderer_preserved": "PASS",
+  "apply_check_repeat_restore": "PASS",
+  "smart_simulation_controls": {
+    "id": "SLEEP",
+    "label_cn": "睡眠",
+    "label_en": "Sleep",
+    "types": [
+      {
+        "id": "SLEEP_DURATION_NUM",
+        "label_cn": "睡眠时长（小时）",
+        "label_en": "Sleep Duration (h)",
+        "type": "Num",
+        "valueTypes": [
+          357
+        ],
+        "defaultValue": 7.3
+      },
+      {
+        "id": "SLEEP_RATIO_PERCENT",
+        "label_cn": "睡眠比例",
+        "label_en": "Sleep Ratio",
+        "type": "Ratio",
+        "valueTypes": [
+          143
+        ],
+        "minNum": 0,
+        "maxNum": 100,
+        "defaultValue": 80
+      }
+    ]
+  },
+  "v2_sha256": "7efd6455419e50cfaa50141216b54f99ed5c34ddc25538599c9d864187a08ffe",
+  "v3_sha256": "cf1cc7e234c9e4da8d7f8918321a4910756f259b161d7e297830b711fb934f9c",
+  "other_controls_unchanged": true,
+  "theme_studio_gui_tested": false,
+  "watch_tested": false
+}

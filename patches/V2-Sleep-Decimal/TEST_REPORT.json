@@ -1,0 +1,20 @@
+{
+  "version": "2 experimental",
+  "original_asar_sha256": "3bf5c09c91dc3f063988aac4f8ad634d6ccaef48fdac596e6d0eefe1bfbf3e74",
+  "mapping_sha256": "084e579876e737de4a32182a9872fc4b0b9c391565695a73fd52e7a0e633fbd4",
+  "tests": {
+    "asar_members_round_trip": true,
+    "unchanged_original_archive_payload": true,
+    "unchanged_other_member_metadata": true,
+    "main_js_node_syntax": true,
+    "renderer_js_node_syntax": true,
+    "isolated_preview_7_3_12_5_0": true,
+    "isolated_compiler_field_mapping": true,
+    "local_copy_apply_restore_sha256": true,
+    "original_hwt_decimal_audit": true,
+    "old_export_missing_decimal_detected": true,
+    "actual_gui": false,
+    "actual_export": false,
+    "watch": false
+  }
+}
